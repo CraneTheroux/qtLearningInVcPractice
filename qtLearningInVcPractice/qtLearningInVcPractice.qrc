@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/qtLearningInVcPractice">
+        <file>background.png</file>
+        <file>coin.png</file>
+        <file>backgroundOfLevelChooce.png</file>
+    </qresource>
+</RCC>
