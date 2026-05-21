@@ -95,11 +95,8 @@
     <QtRcc Include="qtLearningInVcPractice.qrc" />
     <QtUic Include="CoinGame.ui" />
     <QtUic Include="GameContent.ui" />
-    <QtUic Include="qtLearningInVcPractice.ui" />
-    <QtMoc Include="qtLearningInVcPractice.h" />
     <ClCompile Include="CoinGame.cpp" />
     <ClCompile Include="GameContent.cpp" />
-    <ClCompile Include="qtLearningInVcPractice.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>

@@ -1,4 +1,4 @@
-#include "qtLearningInVcPractice.h"
+
 #include <QtWidgets/QApplication>
 #include"CoinGame.h"
 int main(int argc, char *argv[])
